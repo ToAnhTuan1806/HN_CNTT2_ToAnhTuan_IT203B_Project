@@ -91,6 +91,7 @@ public class AuthManagement {
             // ktra trung email ngay khi nhap
             if (userService.findByEmail(email) != null) {
                 System.out.println("Email đã tồn tại, vui lòng thử email khác");
+                continue;
             }
             break;
         }

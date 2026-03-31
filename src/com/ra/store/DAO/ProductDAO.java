@@ -16,7 +16,7 @@ public class ProductDAO {
     // lay toan bo ds sp
     public List<Product> findAll(){
         List<Product> products = new ArrayList<>();
-        String sql = "select * from products order by created_at asc";
+        String sql = "select * from products order by created_at desc";
 
         try (Connection conn = DBConnection.getConnection();
              PreparedStatement ps = conn.prepareStatement(sql);
